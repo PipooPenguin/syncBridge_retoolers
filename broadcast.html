@@ -1,0 +1,10 @@
+<!-- test-channel.html -->
+<script>
+  const bc = new BroadcastChannel("test_channel");
+  bc.onmessage = (e) => console.log("RECEIVED:", e.data);
+
+  function send() {
+    bc.postMessage({ hello: "world", time: Date.now() });
+  }
+</script>
+<button onclick="send()">Send</button>
