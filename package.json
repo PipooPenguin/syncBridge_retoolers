@@ -39,9 +39,9 @@
     "vitest": "^4.0.17"
   },
   "retoolCustomComponentLibraryConfig": {
-    "name": "custom-component-collection",
-    "label": "Custom Component Collection",
-    "description": "A collection of reusable Retool custom components",
+    "name": "SyncBridge",
+    "label": "Sync Bridge",
+    "description": "",
     "entryPoint": "src/index.tsx",
     "outputPath": "dist"
   }
